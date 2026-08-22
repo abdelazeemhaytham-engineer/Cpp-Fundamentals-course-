@@ -1,0 +1,10 @@
+my cross work:
+c= 2 , a= 1 , b= 2 
+c= 3 , a= 2 , b= 3 
+c= 5 , a= 3 , b= 5 
+c= 8 , a= 5 , b= 8
+
+actual program output:
+8
+//because the parenthesis forces the compiler to evaluate all the 
+// expressions and express a single value 
